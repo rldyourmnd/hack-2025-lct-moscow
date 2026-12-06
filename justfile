@@ -10,7 +10,7 @@ setup: setup-backend setup-frontend
 # Prepare the existing backend runtime and dependency sources.
 [group("components")]
 setup-backend:
-    uv venv --python python services/backend/.venv
+    uv venv --clear --python 3.11.17 services/backend/.venv
     uv pip install --python services/backend/.venv/bin/python -r services/backend/requirements.txt
 
 # Install the existing frontend lock without package lifecycle scripts.
