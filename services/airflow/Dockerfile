@@ -4,7 +4,7 @@
 # Production-optimized Apache Airflow with webserver + scheduler in single container
 
 
-FROM apache/airflow:2.7.3-python3.11
+FROM apache/airflow:3.4.0-python3.11
 
 # Switch to root for system installations
 USER root
