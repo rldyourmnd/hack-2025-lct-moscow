@@ -11,19 +11,19 @@ permissions: {}
 
 jobs:
   backend:
-    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/recipe.yml@6bf36eb2f06db5cfee754b34f0fd3a0783f0dcb5 # v0.6.178
+    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/recipe.yml@dda7fa9d75d637dc6ba955393cf4e1bda99e1d1b # v0.6.201
     permissions:
       contents: read
     with:
       hosted-runner: ubuntu-26.04
-      python-version: '3.11.17'
-      uv-version: '0.13.9'
+      python-version: '3.15.2'
+      uv-version: '0.13.10'
       prepare: setup-backend
       recipe: verify-backend
       fetch-depth: 0
 
   frontend:
-    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/recipe.yml@6bf36eb2f06db5cfee754b34f0fd3a0783f0dcb5 # v0.6.178
+    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/recipe.yml@dda7fa9d75d637dc6ba955393cf4e1bda99e1d1b # v0.6.201
     permissions:
       contents: read
     with:
@@ -37,7 +37,7 @@ jobs:
 
   merge-stops:
     if: github.event_name == 'pull_request'
-    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/merge-stops.yml@6bf36eb2f06db5cfee754b34f0fd3a0783f0dcb5 # v0.6.178
+    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/merge-stops.yml@dda7fa9d75d637dc6ba955393cf4e1bda99e1d1b # v0.6.201
     permissions:
       contents: read
 
